@@ -1,0 +1,11 @@
+{
+  "name": "the-handoff",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A local-first coding project continuity workbench",
+  "scripts": {
+    "build": "node build.js",
+    "test": "node tests/engine.test.js",
+    "test:browser": "node tests/browser.test.js"
+  }
+}

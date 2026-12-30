@@ -1,0 +1,11 @@
+'use strict';
+const fs = require('node:fs');
+const path = require('node:path');
+const dir = __dirname;
+const read = name => fs.readFileSync(path.join(dir, name), 'utf8');
+const escapeScript = text => text.replace(/<\/script/gi, '<\\/script');
+const output = read('template.html').replace('{{ENGINE}}', () => escapeScript(read('engine.js'))).replace('{{APP}}', () => escapeScript(read('app.js')));
+if (output.includes('{{ENGINE}}') || output.includes('{{APP}}')) throw new Error('Incomplete template');
+fs.writeFileSync(path.join(dir, 'index.html'), output);
+fs.writeFileSync(path.join(dir, 'The Handoff.html'), output);
+console.log('Built the standalone and web editions.');
