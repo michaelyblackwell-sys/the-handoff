@@ -4,7 +4,7 @@
 
 The Handoff inspects a coding project and generates a portable, reviewed handoff package for the next developer or AI assistant. It runs entirely in the browser, without accounts, uploads or executing the project's commands.
 
-[Try The Handoff](https://michaelyblackwell-sys.github.io/handoff/)
+[Try The Handoff](https://michaelyblackwell.com/handoff/)
 
 ## Use it
 
